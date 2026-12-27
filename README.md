@@ -4,6 +4,26 @@ A **real-time biomedical monitoring system** integrating **Digital Twin (DT)** a
 Built using **STM32 microcontroller**, **biomedical sensors**, and **NodeMCU IoT module** for cloud data visualization.
 
 ---
+
+## Résumé du projet — Français
+
+Projet personnel de développement d'un prototype de système de surveillance biomédicale en temps réel, basé sur un microcontrôleur STM32 et intégrant les technologies de jumeau numérique et d'IoT.
+
+**Compétences techniques mobilisées :**
+
+- Programmation en C embarqué sur STM32
+- Interfaçage de capteurs de température, de respiration et de pouls
+- Acquisition et transmission de données
+- Communication UART
+- Intégration du module IoT NodeMCU
+- Interfaçage d'un écran LCD
+- Commande d'un système d'alarme et de relais
+- Intégration matériel-logiciel
+
+Prototype expérimental réalisé à des fins d'apprentissage et de recherche, non destiné à un usage clinique.
+
+
+---
 ## Hardware Prototype
 
 ![Biomedical System Prototype](Biomedical_system_prototype.jpg)
@@ -12,7 +32,7 @@ Built using **STM32 microcontroller**, **biomedical sensors**, and **NodeMCU IoT
 
 ##  Overview
 Each patient is assigned a **Digital Twin–based Augmented Vision (AV) code**, allowing doctors to view their real-time physiological state.  
-The system enables **faster diagnosis**, **priority-based emergency care**, and **remote patient tracking**.
+The prototype explores approaches to supporting emergency patient monitoring, **priority-based emergency care**, and **remote patient tracking**.
 
 ---
 
@@ -77,7 +97,7 @@ The system enables **faster diagnosis**, **priority-based emergency care**, and 
 
 ---
 
-## Project Applications
+## Potential Applications
 
 - ICU Patient Monitoring
 - Emergency Patient Prioritization

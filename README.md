@@ -1,7 +1,8 @@
 # Biomedical Monitoring System (Digital Twin using STM32)
 
-A **real-time biomedical monitoring system** integrating **Digital Twin (DT)** and **IoT** technologies to improve **emergency response** in hospitals.  
-Built using **STM32 microcontroller**, **biomedical sensors**, and **NodeMCU IoT module** for cloud data visualization.
+A **real-time biomedical monitoring prototype** integrating **Digital Twin (DT)** and **IoT** technologies to explore applications in emergency patient monitoring.
+
+Built using an **STM32 microcontroller**, **biomedical sensors**, and a **NodeMCU IoT module** for cloud data visualization.
 
 ---
 
